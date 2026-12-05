@@ -5,7 +5,7 @@ import PracticeModules from './pages/PracticeModules';
 import MockAssessments from './pages/MockAssessments';
 import AuthPage from './pages/AuthPage';
 
-const API_BASE = 'http://localhost:5000';
+const API_BASE = import.meta.env.VITE_API_URL || 'https://APNA-RENDER-URL.onrender.com';
 
 export default function App() {
   const [user, setUser] = useState(null);
