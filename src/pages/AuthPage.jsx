@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Sparkles, Mail, Lock, User, ArrowRight } from 'lucide-react';
 
-const API_BASE = import.meta.env.VITE_API_URL || 'https://APNA-RENDER-URL.onrender.com';
+const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:5000';
 
 export default function AuthPage({ onAuthSuccess }) {
   const [isLogin, setIsLogin] = useState(true);
